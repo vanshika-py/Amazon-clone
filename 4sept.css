@@ -1,0 +1,23 @@
+.loader {
+    height: 200px;
+    width: 200px;
+    border: 20px solid #BBDCE5;
+    border-bottom: 20px solid #CFAB8D;
+    border-radius: 50%;
+    animation: loadinganimation 5s steps(10) 0s infinite normal;
+    -webkit-animation: loadinganimation 5s steps(10) 0s infinite normal; 
+}
+
+@keyframes loadinganimation{
+     from {
+        transform:rotate(0deg);     
+}
+    to {
+        transform: rotate(360deg);
+    }
+}
+.loader{
+    align-items: center;
+   align-content: center;
+   text-align: center;
+}

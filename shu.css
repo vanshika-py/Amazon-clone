@@ -1,0 +1,32 @@
+ * {
+    margin: 0;
+    padding: 0;
+    color:black;
+}
+
+#navbar {
+        background-color: #0f1111;
+        height: 60px;
+}
+button {
+    background-color: #f08804;
+}
+
+#logo{
+   color: #f08804;
+    font-size: 25px;
+}
+a{
+    margin-right:200px;
+#vanshi{
+    height: 100px;
+    width: 100px;
+}
+.contentbox {
+    height: 200px;
+    width: 100px;
+    border: 2px solid black;
+}
+footer {
+    color: black;
+}

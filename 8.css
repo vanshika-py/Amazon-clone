@@ -1,0 +1,18 @@
+.loader {
+    height: 50px;
+    width: 50px;
+    border: 20px solid cyan;
+    border-top: 20px solid yellow;
+    border-radius: 50%;
+    animation: spinanimate 3s ease-in  infinite;
+    -webkit-animation: spinanimate 3s ease-in  infinite;
+}
+
+@keyframes spinanimate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+}
+}

@@ -1,0 +1,11 @@
+div{
+    background-color: pink;
+    height: 100px;
+    width: 200px;
+}
+
+@media (width : 447px) {
+    div {
+    background-color: red;
+    }
+  }
